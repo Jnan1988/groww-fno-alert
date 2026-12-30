@@ -1,0 +1,20 @@
+[
+  { "symbol": "NIFTY", "exchange": "NSE", "lotSize": 65, "type": "CE", "premium": 118.0, "liquidity": 10 },
+  { "symbol": "BANKNIFTY", "exchange": "NSE", "lotSize": 30, "type": "PE", "premium": 245.0, "liquidity": 10 },
+  { "symbol": "FINNIFTY", "exchange": "NSE", "lotSize": 60, "type": "CE", "premium": 112.0, "liquidity": 9 },
+  { "symbol": "MIDCPNIFTY", "exchange": "NSE", "lotSize": 120, "type": "CE", "premium": 68.0, "liquidity": 8 },
+  { "symbol": "SENSEX", "exchange": "BSE", "lotSize": 20, "type": "PE", "premium": 340.0, "liquidity": 9 },
+  { "symbol": "HDFCBANK", "exchange": "NSE", "lotSize": 650, "type": "CE", "premium": 12.5, "liquidity": 9 },
+  { "symbol": "ICICIBANK", "exchange": "NSE", "lotSize": 700, "type": "CE", "premium": 11.0, "liquidity": 9 },
+  { "symbol": "AXISBANK", "exchange": "NSE", "lotSize": 625, "type": "PE", "premium": 13.0, "liquidity": 8 },
+  { "symbol": "INFY", "exchange": "NSE", "lotSize": 400, "type": "CE", "premium": 19.5, "liquidity": 9 },
+  { "symbol": "TCS", "exchange": "NSE", "lotSize": 225, "type": "CE", "premium": 38.0, "liquidity": 8 },
+  { "symbol": "ITC", "exchange": "NSE", "lotSize": 1725, "type": "CE", "premium": 4.5, "liquidity": 8 },
+  { "symbol": "BHARTIARTL", "exchange": "NSE", "lotSize": 475, "type": "CE", "premium": 18.0, "liquidity": 8 },
+  { "symbol": "BEL", "exchange": "NSE", "lotSize": 1425, "type": "CE", "premium": 6.2, "liquidity": 8 },
+  { "symbol": "COALINDIA", "exchange": "NSE", "lotSize": 1350, "type": "PE", "premium": 6.5, "liquidity": 7 },
+  { "symbol": "BPCL", "exchange": "NSE", "lotSize": 1975, "type": "CE", "premium": 4.8, "liquidity": 7 },
+  { "symbol": "HINDALCO", "exchange": "NSE", "lotSize": 700, "type": "CE", "premium": 11.5, "liquidity": 8 },
+  { "symbol": "HAL", "exchange": "NSE", "lotSize": 150, "type": "CE", "premium": 62.0, "liquidity": 8 },
+  { "symbol": "ASIANPAINT", "exchange": "NSE", "lotSize": 250, "type": "PE", "premium": 46.0, "liquidity": 7 }
+]
